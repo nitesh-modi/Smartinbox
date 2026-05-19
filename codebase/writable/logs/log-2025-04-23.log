@@ -1,0 +1,32 @@
+CRITICAL - 2025-04-23 05:12:32 --> syntax error, unexpected token ":", expecting "]"
+in APPPATH/Controllers/Adminapi.php on line 443.
+ 1 SYSTEMPATH/Router/Router.php(507): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH/Router/Router.php(206): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH/CodeIgniter.php(815): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(449): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 05:12:35 --> syntax error, unexpected token ":", expecting "]"
+in APPPATH/Controllers/Adminapi.php on line 443.
+ 1 SYSTEMPATH/Router/Router.php(507): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH/Router/Router.php(206): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH/CodeIgniter.php(815): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(449): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 05:12:35 --> syntax error, unexpected token ":", expecting "]"
+in APPPATH/Controllers/Adminapi.php on line 443.
+ 1 SYSTEMPATH/Router/Router.php(507): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH/Router/Router.php(206): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH/CodeIgniter.php(815): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(449): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-23 05:12:45 --> syntax error, unexpected token ":", expecting "]"
+in APPPATH/Controllers/Adminapi.php on line 443.
+ 1 SYSTEMPATH/Router/Router.php(507): CodeIgniter\Router\AutoRouter->getRoute()
+ 2 SYSTEMPATH/Router/Router.php(206): CodeIgniter\Router\Router->autoRoute()
+ 3 SYSTEMPATH/CodeIgniter.php(815): CodeIgniter\Router\Router->handle()
+ 4 SYSTEMPATH/CodeIgniter.php(449): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()

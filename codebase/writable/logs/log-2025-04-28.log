@@ -1,0 +1,21 @@
+CRITICAL - 2025-04-28 14:05:06 --> Undefined variable $browserResponse
+in APPPATH/Controllers/Ajax.php on line 245.
+ 1 APPPATH/Controllers/Ajax.php(245): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Ajax->getAgencyUserById()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-28 14:05:22 --> Undefined array key 1
+in APPPATH/Controllers/Authenticate.php on line 152.
+ 1 APPPATH/Controllers/Authenticate.php(152): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Authenticate->postreceiver()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-04-28 14:05:28 --> Undefined variable $browserResponse
+in APPPATH/Controllers/Ajax.php on line 245.
+ 1 APPPATH/Controllers/Ajax.php(245): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Ajax->getAgencyUserById()
+ 3 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()

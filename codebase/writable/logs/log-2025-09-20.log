@@ -1,0 +1,56 @@
+CRITICAL - 2025-09-20 10:29:08 --> Undefined variable $domain
+in APPPATH/Controllers/Adminapi.php on line 866.
+ 1 APPPATH/Controllers/Adminapi.php(866): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-20 10:30:04 --> Undefined variable $domain
+in APPPATH/Controllers/Adminapi.php on line 866.
+ 1 APPPATH/Controllers/Adminapi.php(866): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-20 10:30:57 --> Undefined variable $domain
+in APPPATH/Controllers/Adminapi.php on line 866.
+ 1 APPPATH/Controllers/Adminapi.php(866): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-20 10:31:41 --> Undefined variable $domain
+in APPPATH/Controllers/Adminapi.php on line 866.
+ 1 APPPATH/Controllers/Adminapi.php(866): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-20 10:33:26 --> Undefined variable $domain
+in APPPATH/Controllers/Adminapi.php on line 866.
+ 1 APPPATH/Controllers/Adminapi.php(866): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-20 10:34:39 --> Undefined variable $domain
+in APPPATH/Controllers/Adminapi.php on line 867.
+ 1 APPPATH/Controllers/Adminapi.php(867): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-09-20 10:42:52 --> Undefined variable $records
+in APPPATH/Controllers/Adminapi.php on line 893.
+ 1 APPPATH/Controllers/Adminapi.php(893): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/Adminapi.php(306): App\Controllers\Adminapi->isDomainDnsVerified()
+ 3 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Adminapi->createMailbox()
+ 4 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(66): CodeIgniter\CodeIgniter->run()
